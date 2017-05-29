@@ -1,5 +1,3 @@
-Community Code Headers
-
 An explanatory header will help people find, understand and use you script.
 
 ### Red header: Author
